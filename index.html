@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hidden Gems Around the World</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <h1>Hidden Gems Around the World</h1>
+    <p class="tagline">Six unusual places you probably haven't heard of</p>
+  </header>
+
+  <!-- SEARCH SECTION -->
+  <section class="search-section">
+    <h2>Search for a Hidden Gem</h2>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Type a place name, e.g. Salar de Uyuni">
+      <button id="searchBtn">Search</button>
+    </div>
+  </section>
+
+  <!-- RESULTS SECTION: 6 gems in a row, picture + name -->
+  <section class="results-section">
+    <h2>Our Six Hidden Gems</h2>
+    <div class="gem-row">
+
+      <div class="gem-card" data-gem="1">
+        <img src="https://scarletscribs.wordpress.com/wp-content/uploads/2017/07/20160213-lengkuas-island-belitung-indonesia.jpg" alt="Bremen,Germany">
+        <p class="gem-name">[Bremen, Germany]</p>
+      </div>
+
+      <div class="gem-card" data-gem="2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOQXkUuzK894Ur9I4Gl0UXxNj2zu9H4mD5cI-mKThlJQ&s=10" alt="Wadi Shab,Oman">
+        <p class="gem-name">[Wadi Shab, Oman]</p>
+      </div>
+
+      <div class="gem-card" data-gem="3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Pm4UrKcnY70sSRrDi2nTLLApHdilB842SCxSLPzA5w&s=10" alt="Moalboal, Philippines">
+        <p class="gem-name">[Moalboal, Philippines]</p>
+      </div>
+
+      <div class="gem-card" data-gem="4">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf3Fm8p3ZwAqxxXEhnXl-8neGt4tygxfcdXynsd3rJcg&s=10" alt="Frasers Hill">
+        <p class="gem-name">[Frasers Hill, Malaysia]</p>
+      </div>
+
+      <div class="gem-card" data-gem="5">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZNPScrXWSH3ri3Ob6LzP5ccYUxP7S2vadBtyxmILGkw&s=10" alt="Paros,Greece">
+        <p class="gem-name">[Paros, Greece]</p>
+      </div>
+
+      <div class="gem-card" data-gem="6">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNJRaeSJ_TI62XcPak5LLDH0bs2Kn0NIw3IfVhC4H2vQ&s=10" alt="Placeholder image for gem 6">
+        <p class="gem-name">[Ninh Thuan, Vietnam]</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="details-section" id="detailsSection">
+    <h2>Details</h2>
+    <div class="details-box">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNwxRTuWDzgKPeNPia9uaZNmceBx29PMs0XT8b2J07EA&s=10" alt="Pin" id="detailImage">
+      <h3 id="detailName">[Click a gem above to see its details here]</h3>
+      <p><strong>Full description:</strong> [Write the full description here]</p>
+      <p><strong>Location / Origin:</strong> [Write the country and region here]</p>
+      <ul id="detailFacts">
+        <li>[Interesting fact 1]</li>
+        <li>[Interesting fact 2]</li>
+        <li>[Interesting fact 3]</li>
+      </ul>
+      <p><strong>Extra info:</strong> [Anything else interesting about this place]</p>
+      <button id="favouriteBtn">Save to Favourites</button>
+      <button id="printBtn">Print This Page</button>
+    </div>
+  </section>
+
+  <section class="favourites-section">
+    <h2>Your Favourites</h2>
+    <div class="favourites-box">
+      <p class="favourites-empty">[No favourites saved yet — click "Save to Favourites" on a gem's details]</p>
+      <div class="favourites-row" id="favouritesRow">
+     
+      </div>
+    </div>
+  </section>
+
+  <section class="comparison-section">
+    <h2>Compare Two Gems</h2>
+    <div class="comparison-controls">
+      <select id="compareSelect1">
+        <option value="">Choose first gem</option>
+        <option value="1">[Bremen, Germany]</option>
+        <option value="2">[Wadi Shab, Oman]</option>
+        <option value="3">[Moalboal, Philippines]</option>
+        <option value="4">[Fraser’s Hill, Malaysia]</option>
+        <option value="5">[Paros, Greece]</option>
+        <option value="6">[Ninh Thuan, Vietnam]</option>
+      </select>
+      <select id="compareSelect2">
+        <option value="">Choose second gem</option>
+        <option value="1">[Bremen, Germany]</option>
+        <option value="2">[Wadi Shab, Oman]</option>
+        <option value="3">[Moalboal, Philippines]</option>
+        <option value="4">[Fraser’s Hill, Malaysia]</option>
+        <option value="5">[Paros, Greece]</option>
+        <option value="6">[Ninh Thuan, Vietnam]</option>
+      </select>
+      <button id="compareBtn">Compare</button>
+    </div>
+
+    <div class="comparison-table">
+      <div class="comparison-column">
+        <h3>[Gem 1 Name]</h3>
+        <p><strong>Age:</strong> [fill in]</p>
+        <p><strong>Location:</strong> [fill in]</p>
+        <p><strong>Visitors per year:</strong> [fill in]</p>
+      </div>
+      <div class="comparison-column">
+        <h3>[Gem 2 Name]</h3>
+        <p><strong>Age:</strong> [fill in]</p>
+        <p><strong>Location:</strong> [fill in]</p>
+        <p><strong>Visitors per year:</strong> [fill in]</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="about-section">
+    <h2>About This Project</h2>
+    <p><strong>Why we chose this theme:</strong> When people plan trips, they pull out the same guidebooks and scroll through the same Instagram posts. Everyone heads to the Eiffel Tower, the Colosseum, or the Statue of Liberty—spots that have been photographed a million times. Meanwhile, there are other places that get overlooked. Old stone bridges no one remembers building. Caves with strange echoes. Chapels that have crumbled down to just a single wall and a bell tower. These places have stories just as interesting, views just as beautiful, and a quiet charm that the famous spots have lost. The problem is, nobody tells you about them. They don't show up in travel blogs or on bucket lists. They exist in local memory, passed around by people who live nearby, but they never make it to the wider world. That's why we picked this theme. We got tired of seeing the same places celebrated over and over while genuinely beautiful spots stayed hidden. We wanted to dig into those forgotten corners and bring them out into the open. Not to replace the big landmarks, but to show that there's more out there—places that are just as worth your time, if you know where to look. </p>
+    <p><strong>How we gathered our information:</strong> Our research was built around two main sources: articles and photographs.
+
+Articles: We combed through old newspaper archives, local history books, and online publications. These articles gave us the historical facts—when each landmark was built, who built it, and what purpose it served. Some articles were decades old, written by journalists who had visited these places when they were still in use. Others were more recent, documenting these sites as fading pieces of local history.</p>
+  </section>
+
+  <footer class="site-footer">
+    <p>WPR 261 Project : Hidden Gems Around the World</p>
+  </footer>
+
+
+</body>
+</html>
